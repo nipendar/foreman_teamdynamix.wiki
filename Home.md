@@ -1,8 +1,9 @@
 # foreman_teamdynamix
 A Foreman Plugin for TeamDynamix. It manages a host lifecycle as a corresponding Asset in TeamDynamix.
 
-## configuration
-[:api][:create] All attributes are passed as is to the Team Dynamix API while creating an asset for the Foreman host.
+## Configuration
+[:api][:create]
+* All attributes are passed as is to the Team Dynamix API while creating an asset for the Foreman host.
 
 [:fields] 
 * A link to the asset in Teamdynamix is displayed by default, as first field labelled as URI
