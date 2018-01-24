@@ -7,7 +7,7 @@ A Foreman Plugin for TeamDynamix. It manages a host lifecycle as a corresponding
 
 [:fields] 
 * A link to the asset in Teamdynamix is displayed by default, as first field labelled as URI
-* Nested attributes can be configured as mentioned in example.
+* Nested attributes can be configured as mentioned in example configuration below.
 * If an attribute or nested attribute does not exist or is not found, it would simply not be displayed.
 
 ```
