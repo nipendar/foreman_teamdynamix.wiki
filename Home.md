@@ -2,22 +2,8 @@
 A Foreman Plugin for TeamDynamix. It manages a host's lifecycle as a corresponding Asset in TeamDynamix.
 
 ## Configuration
-[:api][:create] or [:delete]
-* All attributes are passed as is to the TeamDynamix API while creating or deleting a TeamDynamix Asset.
-* An asset gets created or deleted with the Foreman Host create or delete lifecycle event.
 
-[:api][:create][:CustomAttributes]
-
-In order to configure any [Custom Attributes](https://miamioh.teamdynamix.com/SBTDWebApi/Home/type/TeamDynamix.Api.CustomAttributes.CustomAttribute) for the asset.
-* Custom attribute name must match exactly as in API.
-* It must contain expected value for 'id' and 'value' fields.
-* rest of the fields are optional, check the Custom Attribute's definition for what other fields are updatable.
-* String interpolation is supported only for Host instance attributes and is restricted to readonly.
-
-[:fields]
-* A link to the asset in Teamdynamix is displayed by default, as first field labelled as URI
-* Nested attributes can be configured as mentioned in example configuration below.
-* If an attribute or nested attribute does not exist or is not found, it would simply not be displayed.
+Example Configuration
 
 ```
 :teamdynamix:
@@ -46,6 +32,23 @@ In order to configure any [Custom Attributes](https://miamioh.teamdynamix.com/SB
     custom attribute name: Attributes.custom attribute name
     Not an Attribute: Not an Attribute.none
 ```
+
+[:api][:create] or [:delete]
+* All attributes are passed as is to the TeamDynamix API while creating or deleting a TeamDynamix Asset.
+* An asset gets created or deleted with the Foreman Host create or delete lifecycle event.
+
+[:api][:create][:CustomAttributes]
+
+In order to configure any [Custom Attributes](https://miamioh.teamdynamix.com/SBTDWebApi/Home/type/TeamDynamix.Api.CustomAttributes.CustomAttribute) for the asset.
+* Custom attribute name must match exactly as in API.
+* It must contain expected value for 'id' and 'value' fields.
+* rest of the fields are optional, check the Custom Attribute's definition for what other fields are updatable.
+* String interpolation is supported only for Host instance attributes and is restricted to readonly.
+
+[:fields]
+* A link to the asset in Teamdynamix is displayed by default, as first field labelled as URI
+* Nested attributes i.e custom attributes can be configured as mentioned in example configuration below.
+* If an attribute or nested attribute does not exist or is not found, it would simply not be displayed.
 
 ## Add additional host attribute
 rake db:migrate
