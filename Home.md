@@ -30,7 +30,6 @@ Example Configuration, add to settings.yaml
     Owner: OwningCustomerName
     Parent Asset: ParentID
     custom attribute name: Attributes.custom attribute name
-    Not an Attribute: Not an Attribute.none
 ```
 
 [:api][:create] or [:delete]
