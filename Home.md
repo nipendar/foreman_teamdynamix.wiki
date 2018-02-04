@@ -7,11 +7,11 @@ A Foreman Plugin for TeamDynamix. It manages a host lifecycle as a corresponding
 * An asset gets created or deleted with the Foreman Host create or delete lifecycle event.
 
 [:api][:create][:CustomAttributes]
-* To configure any [Custom Attributes](https://miamioh.teamdynamix.com/SBTDWebApi/Home/type/TeamDynamix.Api.CustomAttributes.CustomAttribute) for the asset.
+In order to configure any [Custom Attributes](https://miamioh.teamdynamix.com/SBTDWebApi/Home/type/TeamDynamix.Api.CustomAttributes.CustomAttribute) for the asset.
 * Custom attribute name must match exactly as in API.
 * It must contain expected value for 'id' and 'value' fields.
 * rest of the fields are optional, check the Custom Attribute's definition for what other fields are updatable.
-* String interpolation is suppored only for Host instance attributes and is restricted to readonly.
+* String interpolation is supported only for Host instance attributes and is restricted to readonly.
 
 [:fields]
 * A link to the asset in Teamdynamix is displayed by default, as first field labelled as URI
@@ -42,18 +42,15 @@ A Foreman Plugin for TeamDynamix. It manages a host lifecycle as a corresponding
     Asset ID: ID
     Owner: OwningCustomerName
     Parent Asset: ParentID
-    mu.ci.Description: Attributes.'mu.ci.Description'
-    Ticket Routing Details: Attributes.'Ticket Routing Details'
-    mu.ci.Lifecycle Status: Attributes.mu.ci.Lifecycle Status
+    custom attribute name: Attributes.custom attribute name
     Not an Attribute: Not an Attribute.none
-    non-existent nested attribute: Attributes.does not exist
 ```
 
-## Add additional host attirbute
+## Add additional host attribute
 rake db:migrate
 
 ## Rake Task
-Scans existing hosts and sync corresponding asset in TeamDynamix.
+Scans existing hosts and creates or updates the asset in TeamDynamix.
 * If found, update the fields in the TD asset.
 * If not found, create a TD asset with desired fields.
 * If host does not have a teamdynamix_asset_id or it is deleted via backend, it creates a new asset.
