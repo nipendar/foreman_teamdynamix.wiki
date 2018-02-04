@@ -7,6 +7,7 @@ A Foreman Plugin for TeamDynamix. It manages a host's lifecycle as a correspondi
 * An asset gets created or deleted with the Foreman Host create or delete lifecycle event.
 
 [:api][:create][:CustomAttributes]
+
 In order to configure any [Custom Attributes](https://miamioh.teamdynamix.com/SBTDWebApi/Home/type/TeamDynamix.Api.CustomAttributes.CustomAttribute) for the asset.
 * Custom attribute name must match exactly as in API.
 * It must contain expected value for 'id' and 'value' fields.
