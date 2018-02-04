@@ -51,14 +51,14 @@ rake db:migrate
 
 ## Rake Task
 Scans existing hosts and creates or updates the asset in TeamDynamix.
-* If found, update the fields in the TD asset.
-* If not found, create a TD asset with desired fields.
+* If found, update the fields in the TeamDynamix asset.
+* If not found, create a TeamDynamix asset with desired fields.
 * If host does not have a teamdynamix_asset_id or it is deleted via backend, it creates a new asset.
 
 It could be run for all the hosts as:
 * rake hosts:sync_with_teamdynamix
 
-Or for specific hosts as:
+Or for specific hosts as (No space b/w hostnames):
 * rake hosts:sync_with_teamdynamix[hostname1,hostname2,..,hostnameX]
 
 ## Development
