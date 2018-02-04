@@ -30,7 +30,7 @@ Example Configuration, add to settings.yaml
 ```
 
 [:api][:create] or [:delete]
-* All attributes are passed as is to the TeamDynamix API while creating or deleting a TeamDynamix Asset.
+* All attributes are passed to the TeamDynamix API as is, while creating or deleting a TeamDynamix Asset.
 * An asset gets created or deleted with the Foreman Host create or delete lifecycle event.
 
 [:api][:create][:CustomAttributes]
