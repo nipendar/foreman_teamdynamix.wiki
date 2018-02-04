@@ -18,9 +18,6 @@ Example Configuration, add to settings.yaml
       :CustomAttributes:
         custom attribute name:
           id: integer_id
-          value: integer or string value
-        custom attribute name:
-          id: integer_id
           value: "lorem ipsum #{host.host_attribute_name}"
     :delete
       :StatusID: integer_id
