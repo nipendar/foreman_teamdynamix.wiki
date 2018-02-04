@@ -43,7 +43,7 @@ In order to configure any [Custom Attributes](https://miamioh.teamdynamix.com/SB
 
 [:fields]
 * A link to the asset in Teamdynamix is displayed by default, as first field labelled as URI
-* Nested attributes i.e custom attributes can be configured as mentioned in example configuration below.
+* Nested attributes i.e custom attributes can be configured as mentioned in example configuration.
 * If an attribute or nested attribute does not exist or is not found, it would simply not be displayed.
 
 ## Add additional host attribute
