@@ -1,5 +1,5 @@
 # foreman_teamdynamix
-A Foreman Plugin for TeamDynamix. It manages a host lifecycle as a corresponding Asset in TeamDynamix.
+A Foreman Plugin for TeamDynamix. It manages a host's lifecycle as a corresponding Asset in TeamDynamix.
 
 ## Configuration
 [:api][:create] or [:delete]
