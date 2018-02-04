@@ -3,7 +3,7 @@ A Foreman Plugin for TeamDynamix. It manages a host's lifecycle as a correspondi
 
 ## Configuration
 
-Example Configuration
+Example Configuration, add to settings.yaml
 
 ```
 :teamdynamix:
@@ -19,7 +19,7 @@ Example Configuration
         custom attribute name:
           id: integer_id
           value: integer or string value
-        custom attribute dynamic value:
+        custom attribute name:
           id: integer_id
           value: "lorem ipsum #{host.host_attribute_name}"
     :delete
