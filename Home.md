@@ -14,32 +14,31 @@ Example Configuration, add to settings.yaml
     :password: 'password'
     :create:
       :StatusID: integer_id
-      :OwningCustomerName: string
-      :CustomAttributes:
-        custom attribute name:
-          id: integer_id
-          value: "lorem ipsum #{host.host_attribute_name}"
+      :attribute_name: string
+      :Attributes:
+      - name: custom attribute name
+        id: integer_id
+        value: integer or string value
+      - name: custom attribute with dynamic value
+        id: integer_id
+        value: "lorem ipsum #{host.host_attribute_name}"
     :delete
       :StatusID: integer_id
   :title: 'custom title for Team Dynamix Tab'
   :fields:
     Asset ID: ID
-    Owner: OwningCustomerName
-    Parent Asset: ParentID
+    Asset attribute tag: Asset Attribute Name
     custom attribute name: Attributes.custom attribute name
 ```
-
 [:api][:create] or [:delete]
 * All attributes are passed to the TeamDynamix API as is, while creating or deleting a TeamDynamix Asset.
 * An asset gets created or deleted with the Foreman Host create or delete lifecycle event.
 
-[:api][:create][:CustomAttributes]
-
-In order to configure any [Custom Attributes](https://miamioh.teamdynamix.com/SBTDWebApi/Home/type/TeamDynamix.Api.CustomAttributes.CustomAttribute) for the asset.
-* Custom attribute name must match exactly as in API.
+[:api][:create][:Attributes]
+* To configure any [Custom Attributes](https://api.teamdynamix.com/TDWebApi/Home/type/TeamDynamix.Api.CustomAttributes.CustomAttribute) for the asset.
 * It must contain expected value for 'id' and 'value' fields.
 * rest of the fields are optional, check the Custom Attribute's definition for what other fields are updatable.
-* String interpolation is supported only for Host instance attributes and is restricted to readonly.
+* String interpolation is suppored for custom attribute's value.
 
 [:fields]
 * A link to the asset in Teamdynamix is displayed by default, as first field labelled as URI
@@ -59,7 +58,7 @@ It could be run for all the hosts as:
 * rake hosts:sync_with_teamdynamix
 
 Or for specific hosts as (No space b/w hostnames):
-* rake hosts:sync_with_teamdynamix[hostname1,hostname2,..,hostnameX]
+* rake hosts:sync_with_teamdynamix[hostname_1,hostname_2,..,hostname_X]
 
 ## Development
 gem install foreman_teamdynamix --dev
