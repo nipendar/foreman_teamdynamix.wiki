@@ -3,10 +3,12 @@ A Foreman Plugin for TeamDynamix. It manages a host's life cycle as a correspond
 
 ## Installation
 
-To install foreman_teamdynamix require it in your gem file. Then update foreman to include the gem.
-
+To install foreman_teamdynamix require it in your gem file by adding the line.
 ```
 gem 'foreman_teamdynamix'
+```
+Then update foreman to include the gem with the command.
+```
 bundle update foreman_teamdynamix
 ```
 
