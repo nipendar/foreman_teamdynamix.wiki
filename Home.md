@@ -70,9 +70,6 @@ Example Configuration
 * Nested attributes i.e custom attributes can be configured as mentioned in example configuration.
 * If an attribute or nested attribute does not exist or is not found, it would simply not be displayed.
 
-## Note
-foreman running locally (i.e not installed via rpm/debian package) does not use settings from /etc/foreman/plugins/
-
 ## Add additional host attribute
 ```
 rake db:migrate
@@ -80,6 +77,12 @@ rake db:migrate
 
 ## Verify the TeamDynamix Tab is loaded
 Navigate to /hosts/, click on one of the listed host. There should be tabs: 'Properties', 'Metrics', 'Templates', 'NICs' and 'teamdynamix.title or Team Dynamix Tab'
+
+## Note
+foreman running locally (i.e not installed via rpm/debian package) does not use settings from /etc/foreman/plugins/
+
+## Development mode
+Add the teamdynamix config to <foreman_repo>/config/settings.yaml
 
 ## Rake Task
 ```
@@ -89,9 +92,6 @@ Gets existing assets in TeamDynamix based on search params [:teamdynamix][:api][
 * If host has teamdynamix_asset_id, update the corresponding TeamDynamix asset.
 * If host name matches the asset Name or SerialNumber, update the host and the corresponding TeamDynamix asset.
 * If host has no matching asset, create an asset in TeamDynamix with configured fields.
-
-## Development mode
-Add the teamdynamix config to <foreman_repo>/config/settings.yaml
 
 ## Test mode
 ```
