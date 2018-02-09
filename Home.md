@@ -78,10 +78,8 @@ rake db:migrate
 ## Verify the TeamDynamix Tab is loaded
 Navigate to /hosts/, click on one of the listed host. There should be tabs: 'Properties', 'Metrics', 'Templates', 'NICs' and 'teamdynamix.title or Team Dynamix Tab'
 
-## Note
-foreman running locally (i.e not installed via rpm/debian package) does not use settings from /etc/foreman/plugins/
-
 ## Development mode
+foreman running locally (i.e not installed via rpm/debian package) does not use settings from /etc/foreman/plugins/
 Add the teamdynamix config to <foreman_repo>/config/settings.yaml
 
 ## Rake Task
@@ -100,10 +98,6 @@ rake test:foreman_teamdynamix
 ```
 
 ## Notes
-
-This project is still incomplete and in development. 
-
-Copyright (c) 2017 Joe Lyons Stannard III
 
 This program is free software: you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by
