@@ -70,6 +70,9 @@ Example Configuration
 * Nested attributes i.e custom attributes can be configured as mentioned in example configuration.
 * If an attribute or nested attribute does not exist or is not found, it would simply not be displayed.
 
+## Note
+foreman running locally (i.e not installed via rpm/debian package) does not use settings from /etc/foreman/plugins/
+
 ## Add additional host attribute
 ```
 rake db:migrate
