@@ -24,6 +24,11 @@ Example Configuration, add to settings.yaml
         value: "lorem ipsum #{host.host_attribute_name}"
     :delete
       :StatusID: integer_id
+    :search:
+      AppID: 741
+      StatusName: In Use
+      RequestingCustomerID: 00000000-0000-0000-0000-000000000000
+      OwningDepartmentID: 15798
   :title: 'custom title for TeamDynamix Tab'
   :fields:
     Asset ID: ID
