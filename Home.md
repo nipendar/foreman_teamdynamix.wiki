@@ -55,12 +55,12 @@ Example Configuration, add to settings.yaml
 rake db:migrate
 
 ## Rake Task
-Gets existing assets in TeamDynamix based on search params [:teamdynamix][:api][:search] and then scans hosts to sync them with the TeamDynamix.
-* If host has teamdynamix_asset_id update the corresponding TeamDynamix asset.
-* If host name matches the asset Name or SerialNumber update the corresponding TeamDynamix asset.
+Gets existing assets in TeamDynamix based on search params [:teamdynamix][:api][:search]. Then scans the hosts and sync them with TeamDynamix.
+* If host has teamdynamix_asset_id, update the corresponding TeamDynamix asset.
+* If host name matches the asset Name or SerialNumber, update the host and the corresponding TeamDynamix asset.
 * If host has no matching asset, create an asset in TeamDynamix with configured fields.
 
-It could be run for all the hosts as:
+It could be run as:
 * rake hosts:sync_with_teamdynamix
 
 ## Development
